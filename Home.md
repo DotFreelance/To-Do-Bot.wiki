@@ -13,6 +13,10 @@
 ## To-Do-Bot
 **[Asana Project Management Tool](https://app.asana.com/0/79240126926484/list)**  
 For all of our documentation, task tracking and logs.
+
+**[Project Documentation Directory](https://github.com/DotFreelance/To-Do-Bot/tree/master/Documentation)**  
+A repository copy of the documents we keep.
+
 ### Vision Statement
 
 The To-Do-Bot Android app will be used to track day-to-day tasks. It will provide an easy, accessible way to add and view tasks in a manner that does not require a major learning curve for an average Android user.
