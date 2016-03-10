@@ -20,3 +20,15 @@ provide a more comprehensive name over the placeholder that was previously chose
 - Modified the setTaskDescription to update the database with the new description.
 - Added calls in TaskListItemAdapter’s getView to handle focusing and the keyboard when a new item is created and updated.
 - Removed the counter from TaskListManager
+
+###March 4th, 2016
+- Changed the plus and delete png files to have transparency as background.
+- Added an icon for the app.
+- Added currentFocus property to TaskListItemAdapter to track the focus of our user.
+	- This is because the Adapter redraws the list frequently.
+	- This also came with a getter and setter.
+- Refactored updateTaskItemDescription to use the currentPosition value instead of the convoluted method of getting the item index.
+- Added extra checks to TaskListItemAdapter to handle weird focus issues.
+- Modified the init list SQL to not add checked items to the list.
+- Refactored and modified the check method on TaskListItem.
+- Refactored the onClick event for checkboxes… the design pattern I provided to BaileyBox wasn’t great.
