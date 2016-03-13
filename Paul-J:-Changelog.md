@@ -32,3 +32,8 @@ provide a more comprehensive name over the placeholder that was previously chose
 - Modified the init list SQL to not add checked items to the list.
 - Refactored and modified the check method on TaskListItem.
 - Refactored the onClick event for checkboxes… the design pattern I provided to BaileyBox wasn’t great.
+
+###March 12th, 2016
+- Added a column ‘priority’ for task priority persistence.
+- Added support structure for a priority property in TaskListItem
+- Added appropriate database accessors for TaskListItem add and TaskListManager init
