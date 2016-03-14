@@ -37,3 +37,10 @@ provide a more comprehensive name over the placeholder that was previously chose
 - Added a column ‘priority’ for task priority persistence.
 - Added support structure for a priority property in TaskListItem
 - Added appropriate database accessors for TaskListItem add and TaskListManager init
+
+###March 13th, 2016
+- Modified Lam’s DeleteTask onClick handler to use the provided currentPosition value instead of creating a value through a convoluted method… again the design pattern I provided to Lam wasn’t great.
+- Modified each of the priority images: none, medium and high to have transparent backgrounds.
+- Modified the drop down menu to have a more attractive background colour.
+- Removed the Add Alarm Time EditText box for now - we just don’t want to have the elements there for this iteration.
+- Fixed the bug **Deleting task while trying to edit text causes program crash**
