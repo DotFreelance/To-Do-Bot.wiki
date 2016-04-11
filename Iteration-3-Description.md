@@ -1,10 +1,13 @@
-Many changes were made to the project this iteration.
+**Important Note for running the application:**  
+Our application requires permissions for the camera and your camera roll. You may need to turn these on in your emulator.
+
+**Iteration 3 is in the Documents folder found [here](https://github.com/DotFreelance/To-Do-Bot/tree/master/Documentation/Itr3).**
+
+**Many changes were made to the project this iteration.**
 - Several new features were completed.
 - The architecture changed fairly significantly. A new architecture diagram will be available in our documentation folder.
 - All of our found bugs were resolved.
 - Several tests were written.
-
-**Iteration 3 is in the Documents folder found [here](https://github.com/DotFreelance/To-Do-Bot/tree/master/Documentation/Itr3).**
 
 The documents are as follows:  
 **Iteration 3 - Planning.pdf**  
