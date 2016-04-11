@@ -26,3 +26,6 @@ Which contains:
 
 **FinalArchitectureLayout/ArchitectureLayout.png**  
 The new architecture diagram in UML style. Note: there are additional diagrams for added detail.
+
+**Software Engineering 7 - Group Log - Tasks Log.pdf**  
+The group logs for hours.
