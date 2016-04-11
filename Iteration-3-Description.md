@@ -4,6 +4,8 @@ Many changes were made to the project this iteration.
 - All of our found bugs were resolved.
 - Several tests were written.
 
+Iteration 3 is in the Documents folder found [here](https://github.com/DotFreelance/To-Do-Bot/tree/master/Documentation/Itr3).
+
 The documents are as follows:  
 **Iteration 3 - Planning.pdf**  
 Which contains:
@@ -19,5 +21,5 @@ Which contains:
 - The 3 Code Smells ( and the refactoring we did to solve them )
 - Conclusion, including a _"What We Learned"_
 
-**ArchitectureLayout.png**
+**FinalArchitectureLayout/ArchitectureLayout.png**
 The new architecture diagram in UML style. Note: there are additional diagrams for added detail.
