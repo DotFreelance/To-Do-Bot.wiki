@@ -21,5 +21,5 @@ Which contains:
 - The 3 Code Smells ( and the refactoring we did to solve them )
 - Conclusion, including a _"What We Learned"_
 
-**FinalArchitectureLayout/ArchitectureLayout.png**
+**FinalArchitectureLayout/ArchitectureLayout.png**  
 The new architecture diagram in UML style. Note: there are additional diagrams for added detail.
