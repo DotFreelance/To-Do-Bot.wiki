@@ -4,7 +4,7 @@ Many changes were made to the project this iteration.
 - All of our found bugs were resolved.
 - Several tests were written.
 
-Iteration 3 is in the Documents folder found [here](https://github.com/DotFreelance/To-Do-Bot/tree/master/Documentation/Itr3).
+**Iteration 3 is in the Documents folder found [here](https://github.com/DotFreelance/To-Do-Bot/tree/master/Documentation/Itr3).**
 
 The documents are as follows:  
 **Iteration 3 - Planning.pdf**  
